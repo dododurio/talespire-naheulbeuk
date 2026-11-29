@@ -1,0 +1,48 @@
+{
+  "manifestVersion": 1, 
+  "name": "mySymbioteName", 
+  "entryPoint": "/index.html" ,
+  "summary": "Module to manage caractersheets and stuff for the rpg naheulbeuk", 
+  "descriptionFilePath": "string", 
+  "version": "0.1-Alpha", 
+  "license": "CC BY-NC-SA", 
+  "about": {
+    "website": "https://github.com/dododurio/talespire-naheulbeuk", 
+    "authors": [ 
+      "Joachim G."
+    ]
+  },
+  "api": { 
+    "version": "0.1", 
+    "initializeEarly": false, 
+    "doNotUseNickname": false, 
+    "initTimeout": 10, 
+    "subscriptions": { 
+      "category": { 
+        "eventSource": "myEventHandlerFunction" 
+      } 
+    },
+    "interop": {
+        "id": "TOSET"
+    }
+  },
+  "controls": { 
+    "reload": false, 
+    "navigation": false 
+  },
+  "kind": "string", 
+  "icons": { 
+    "64x64": "string", 
+    "notification": "string" 
+  },
+  "environment": { 
+    "webViewBackgroundColor": "hexcode", 
+    "loadTargetBehavior": "string", 
+    "capabilities": [ 
+      "string" 
+    ],
+    "extras": [ 
+      "string" 
+    ]
+  }
+}
