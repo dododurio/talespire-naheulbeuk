@@ -7,3 +7,20 @@
 body{
     background-color: grey;
 }
+
+input[type="number"]{
+    width: 20px;
+}
+
+
+/* Hide Arrow to input number*/
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}

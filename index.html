@@ -234,8 +234,108 @@
                     </div>
                 </fieldset>
                 <fieldset>
+                    <div class="field">
+                        <legend>R&eacute;partition de la protection</legend>
+                        <div class="x">
+
+                        </div>
+                        <div class="x">
+                            <label>Truc de mauviette (+1 en PR MAGIQUE)</label><input type="checkbox">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
                     <legend>&Eacute;QUIPEMENT et TRUCS</legend>
                     <MODIFIER></MODIFIER>
+                </fieldset>
+                <fieldset>
+                    <legend>LE COIN DES &Eacute;RUDITS</legend>
+                    <div class="field">
+                        
+                        <div class="x">
+                            <label>&Eacute;nergie astrale actuelle / max</label><input type="number" id="energie-current" size="2">/<input type="number" id="energie-max" size="2">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <div class="type-magie">
+                            <div>
+                                <span class="magie-title">MagiePhys</span>
+                                <br />
+                                <span>Moyenne INT et AD</span>
+                            </div>
+                            <div>
+                                <input type="number" id="magie-phys">
+                            </div>
+                            <div>
+                                <span class="magie-title">MagiePsy</span>
+                                <br />
+                                <span>Moyenne INT et CHA</span>
+                            </div>
+                            <div>
+                                <input type="number" id="magie-psy">
+                            </div>   
+                        </div>                     
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <div class="x">
+                            <label>Bonus d'intelligence aux d&eacute;g&acirc;ts </label><input type="number" id="bonus-degat-magique">
+                        </div>
+                        <div class="x">
+                            <label>Autre bonus magie/pr&ecirc;trise : </label><input type="number" id="autre-bonus-magie-1">
+                        </div>
+                        <div class="x">
+                            <label>Autre bonus magie/pr&ecirc;trise : </label><input type="number" id="autre-bonus-magie-2">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <legend>MES LIVRES</legend>
+                        <div class="livres" id="liste-livres">
+
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <legend>INGREDIENTS</legend>
+                        <div id="liste-ingredient">
+
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <legend>POTIONS et FIOLES</legend>
+                        <div>
+                            <!-- A MODIFIER EN JAVASCRIPT -->
+                            <input type="number" id="potion-dose-1"><label>doses : </label><input type="text">
+                            <label>effets : </label><input type="text" id="potion-effet-1">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <legend>OBJETS CHARG&Eacute;S</legend>
+                        <div>
+                            <!-- A MODIFIER EN JAVASCRIPT -->
+                            <input type="number" id="objet-charge-1"><label>charges : </label><input type="text">
+                            <label>effets : </label><input type="text" id="objet-charge-effet-1">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <legend>OBJETS SP&Eacute;CIAUX</legend>
+                        <div>
+                            <!-- A MODIFIER EN JAVASCRIPT -->
+                            <input type="text" id="objet-special-1">
+                        </div>
+                    </div>
                 </fieldset>
             </form>
         </main>
