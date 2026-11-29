@@ -1,9 +1,246 @@
-<!DOCTYPE html lang="fr">
-<html>
+<!DOCTYPE html>
+<html lang="fr">
     <head>
         <title>Naheulbeuk</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <header>
+            <nav></nav>
+        </header>
+        <main>
 
+            <form id="fiche-hero" autocomplete="off">
+                <fieldset>
+                    <legend>Identit&eacute;</legend>
+                    <div class="field">
+                        <div class="x"><label>Nom : </label><input type="text" name="nom"></div>
+                        <div class="x"><label>M&eacute;tier : </label><input type="text" name="metier"></div>
+                        <div class="x"><label>Sexe : </label><input type="text" name="sexe"></div>
+                        <div class=""><label>Signes particuliers</label><textarea id="signes-particuliers"></textarea></div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Caract&eacute;ristiques</legend>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>Carac. de base</th>
+                                <th>Carac. modifi&eacute;</th>
+                            </tr>                           
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Courage (COU)</td>
+                                <td><input type="number" id="stat-cou-base"></td>
+                                <td><input type="number" id="stat-cou-modi"></td>
+                            </tr>
+                            <tr>
+                                <td>Intelligence (INT)</td>
+                                <td><input type="number" id="stat-int-base"></td>
+                                <td><input type="number" id="stat-int-modi"></td>                                
+                            </tr>
+                            <tr>
+                                <td>Charisme (CHA)</td>
+                                <td><input type="number" id="stat-cha-base"></td>
+                                <td><input type="number" id="stat-cha-modi"></td>                                
+                            </tr>
+                            <tr>
+                                <td>Adresse (AD)</td>
+                                <td><input type="number" id="stat-ad-base"></td>
+                                <td><input type="number" id="stat-ad-modi"></td>                                
+                            </tr>
+                            <tr>
+                                <td>Force (FO)</td>
+                                <td><input type="number" id="stat-fo-base"></td>
+                                <td><input type="number" id="stat-fo-modi"></td>                                
+                            </tr>
+                        </tbody>
+                    </table>
+                </fieldset>
+                <fieldset>
+                    <legend>Exp&eacute;rience</legend>
+                    <div class="field">
+                        <div class="x">
+                            <label>Exp&eacute;rience </label><input type="number" id="expérience">
+                        </div>
+                        <div class="x">
+                            <label>Niveau: </label><input type="number" id="niveau">
+                        </div>
+                        <div class="x">
+                            <label>R&eacute;sistance Magique : </label><input type="number" id="res-mag">
+                        </div>
+                        <div class="x">
+                            <label>Points de destins : </label><input type="number" id="niveau">
+                        </div>
+                        <div class="x">
+                            <label>Energie vitale max. : </label><input type="number" id="pv-max">
+                            <p>Elle ne change qu'au passage de niveau</p>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Comp&eacute;tences</legend>
+                    
+                </fieldset>
+                <fieldset>
+                    <legend>Mes Richesses</legend>
+                    <div class="field">
+                        <div class="x">
+                            <label>Or</label><input type="number" id="or">
+                        </div>
+                        <div class="x">
+                            <label>Argent</label><input type="number" id="argent">
+                        </div>
+                        <div class="x">
+                            <label>Lingot de Thritil</label><input type="number" id="l-thritil">
+                        </div>
+                        <div class="x">
+                            <label>Lingot de berylium</label><input type="number" id="l-berylium">
+                        </div>                        
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>ARMEMENT ET BASTON</legend>
+                    <div class="field">
+                        <div id="bonus-force">Bonus FO: <input type="number" id="bonus-force"></div>
+                        <div class="x">
+                            <ol type="1">
+                                <li>
+                                    <input type="text"> Bonus/Malus <input type="number" id="arme-1-bonus-malus"> P.I. <input type="text" id="arme-1-pi"><br/>
+                                    Notes et d&eacute;tails : <input type="text" id="arme-1-notes"> Rupture: <input type="number" id="arme-1-rupture">
+                                </li>
+                                <li>
+                                    <input type="text"> Bonus/Malus <input type="number" id="arme-2-bonus-malus"> P.I. <input type="text" id="arme-2-pi"><br/>
+                                    Notes et d&eacute;tails : <input type="text" id="arme-2-notes"> Rupture: <input type="number" id="arme-2-rupture">
+                                </li>
+                                <li>
+                                    <input type="text"> Bonus/Malus <input type="number" id="arme-3-bonus-malus"> P.I. <input type="text" id="arme-3-pi"><br/>
+                                    Notes et d&eacute;tails : <input type="text" id="arme-3-notes"> Rupture: <input type="number" id="arme-3-rupture">
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <legend>ARMURES ET PROTECTIONS</legend>
+                        <div class="x">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Pi&egrave;ce d'armure</th>
+                                        <th>Bonus / Malus</th>
+                                        <th>PR nat.</th>
+                                        <th>PR mag.</th>
+                                        <th>Rup.</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><input type="text" id="armure-tete"></td>
+                                        <td><input type="text" id="armure-tete-bonus"></td>
+                                        <td><input type="text" id="armure-tete-pr-nat"></td>
+                                        <td><input type="text" id="armure-tete-pr-mag"></td>
+                                        <td><input type="text" id="armure-tete-rup"></td>
+                                    </tr>
+                                    <tr>
+                                        <td><input type="text" id="armure-bras"></td>
+                                        <td><input type="text" id="armure-bras-bonus"></td>
+                                        <td><input type="text" id="armure-bras-pr-nat"></td>
+                                        <td><input type="text" id="armure-bras-pr-mag"></td>
+                                        <td><input type="text" id="armure-bras-rup"></td>
+                                    </tr>
+                                    <tr>
+                                        <td><input type="text" id="armure-bouclier"></td>
+                                        <td><input type="text" id="armure-bouclier-bonus"></td>
+                                        <td><input type="text" id="armure-bouclier-pr-nat"></td>
+                                        <td><input type="text" id="armure-bouclier-pr-mag"></td>
+                                        <td><input type="text" id="armure-bouclier-rup"></td>
+                                    </tr>
+                                    <tr>
+                                        <td><input type="text" id="armure-torse"></td>
+                                        <td><input type="text" id="armure-torse-bonus"></td>
+                                        <td><input type="text" id="armure-torse-pr-nat"></td>
+                                        <td><input type="text" id="armure-torse-pr-mag"></td>
+                                        <td><input type="text" id="armure-torse-rup"></td>
+                                    </tr>
+                                    <tr>
+                                        <td><input type="text" id="armure-mains"></td>
+                                        <td><input type="text" id="armure-mains-bonus"></td>
+                                        <td><input type="text" id="armure-mains-pr-nat"></td>
+                                        <td><input type="text" id="armure-mains-pr-mag"></td>
+                                        <td><input type="text" id="armure-mains-rup"></td>
+                                    </tr>
+                                    <tr>
+                                        <td><input type="text" id="armure-jambes"></td>
+                                        <td><input type="text" id="armure-jambes-bonus"></td>
+                                        <td><input type="text" id="armure-jambes-pr-nat"></td>
+                                        <td><input type="text" id="armure-jambes-pr-mag"></td>
+                                        <td><input type="text" id="armure-jambes-rup"></td>
+                                    </tr>
+                                    <tr>
+                                        <td><input type="text" id="armure-pieds"></td>
+                                        <td><input type="text" id="armure-pieds-bonus"></td>
+                                        <td><input type="text" id="armure-pieds-pr-nat"></td>
+                                        <td><input type="text" id="armure-pieds-pr-mag"></td>
+                                        <td><input type="text" id="armure-pieds-rup"></td>
+                                    </tr>                                      
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Caract&eacute;ristiques de COMBAT</legend>
+                    <div class="field">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                    <th>De Base</th>
+                                    <th>Arme 1</th>
+                                    <th>Arme 2</th>
+                                    <th>Arme 3</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Attaque (AT)</td>
+                                    <td><input type="number" id="attaque-base"></td>
+                                    <td><input type="number" id="attaque-arme-1"></td>
+                                    <td><input type="number" id="attaque-arme-2"></td>
+                                    <td><input type="number" id="attaque-arme-3"></td>
+                                </tr>
+                                <tr>
+                                    <td>Parade (PRD)</td>
+                                    <td><input type="number" id="parade-base"></td>
+                                    <td><input type="number" id="parade-arme-1"></td>
+                                    <td><input type="number" id="parade-arme-2"></td>
+                                    <td><input type="number" id="parade-arme-3"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="field">
+                        <label>PR naturelle</label><input type="number" id="pr-naturelle">
+                        <label>PR magique</label><input type="number" id="pr-magique">
+                        <label>Total PR</label><input type="number" id="pr-total">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>&Eacute;QUIPEMENT et TRUCS</legend>
+                    <MODIFIER></MODIFIER>
+                </fieldset>
+            </form>
+        </main>
+        <footer>
+            <script src="script.js"></script>
+        </footer>
     </body>
 </html>

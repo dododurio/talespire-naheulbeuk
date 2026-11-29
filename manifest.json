@@ -1,9 +1,9 @@
 {
   "manifestVersion": 1, 
-  "name": "mySymbioteName", 
+  "name": "naheulbeuk - character sheet", 
   "entryPoint": "/index.html" ,
-  "summary": "Module to manage caractersheets and stuff for the rpg naheulbeuk", 
-  "descriptionFilePath": "string", 
+  "summary": "Module to manage caractersheets and items for the free rpg naheulbeuk", 
+  "descriptionFilePath": "/README.md", 
   "version": "0.1-Alpha", 
   "license": "CC BY-NC-SA", 
   "about": {
@@ -23,26 +23,29 @@
       } 
     },
     "interop": {
-        "id": "TOSET"
+        "id": "2d65194f-cfa7-4334-bb94-371cd4bdc791"
     }
   },
   "controls": { 
     "reload": false, 
     "navigation": false 
   },
-  "kind": "string", 
+  "kind": "webView", 
   "icons": { 
-    "64x64": "string", 
-    "notification": "string" 
+    "64x64": "/icon.png", 
+    "notification": "/icon.png" 
   },
   "environment": { 
-    "webViewBackgroundColor": "hexcode", 
-    "loadTargetBehavior": "string", 
+    "webViewBackgroundColor": "#000", 
+    "loadTargetBehavior": "none", 
     "capabilities": [ 
-      "string" 
+      "" 
     ],
     "extras": [ 
-      "string" 
+      "diceFinder",
+      "icons",
+      "fonts",
+      "colorStyles"
     ]
   }
 }

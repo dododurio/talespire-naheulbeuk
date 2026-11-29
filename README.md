@@ -1,2 +1,3 @@
-# talespire-naheulbeuk
-Provide the caracter sheet and items for the rpg naheulbeuk
+# naheulbeuk - character sheet
+
+A sparkling new symbiote!
