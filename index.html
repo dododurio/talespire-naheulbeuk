@@ -8,10 +8,14 @@
     </head>
     <body>
         <header>
-            <nav></nav>
+            <nav>
+                <button></button>
+                <button></button>
+                <button></button>
+                <button></button>
+            </nav>
         </header>
         <main>
-
             <form id="fiche-hero" autocomplete="off">
                 <fieldset>
                     <legend>Identit&eacute;</legend>
@@ -65,7 +69,7 @@
                     <legend>Exp&eacute;rience</legend>
                     <div class="field">
                         <div class="x">
-                            <label>Exp&eacute;rience </label><input type="number" id="expérience">
+                            <label>Exp&eacute;rience </label><input type="number" id="exp&eacute:rience">
                         </div>
                         <div class="x">
                             <label>Niveau: </label><input type="number" id="niveau">
@@ -77,8 +81,8 @@
                             <label>Points de destins : </label><input type="number" id="niveau">
                         </div>
                         <div class="x">
-                            <label>Energie vitale max. : </label><input type="number" id="pv-max">
-                            <p>Elle ne change qu'au passage de niveau</p>
+                            <label>Energie vitale (actuelle/max):</label><input type="number" id="pv-courant">/<input type="number" id="pv-max">
+                            <p>La valeur max ne change qu'au passage de niveau</p>
                         </div>
                     </div>
                 </fieldset>
@@ -248,6 +252,7 @@
                     <legend>&Eacute;QUIPEMENT et TRUCS</legend>
                     <MODIFIER></MODIFIER>
                 </fieldset>
+                <h1>LE COIN DES &Eacute;RUDITS</h1>
                 <fieldset>
                     <legend>LE COIN DES &Eacute;RUDITS</legend>
                     <div class="field">
@@ -337,10 +342,115 @@
                         </div>
                     </div>
                 </fieldset>
+                <h1>LE COIN DES BAROUDEURS</h1>
+                <fieldset>
+                    <legend>ARMES &Agrave; POUDRE ET SP&Eacute;CIALES</legend>
+                    <div class="field">
+                        <div class="x">
+                            <label>Arme : </label><input type="text" id="arme-special-1">
+                        </div>
+                        <div class="arme-special-1-detail">
+                        </div>
+                        <div class="x">
+                            <label>Arme : </label><input type="text" id="arme-special-2">
+                        </div>
+                        <div class="arme-special-2-detail">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>MONTURES ET ANIMAUX</legend>
+                    <div class="field">
+                        <div class="x">
+                            <label>Bestioles : </label><input type="text" id="bestiole-1">
+                        </div>
+                        <div class="bestiole-1-detail">
+                        </div>
+                        <div class="x">
+                            <label>Bestioles : </label><input type="text" id="bestiole-2">
+                        </div>
+                        <div class="bestiole-2-detail">
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>MUNITIONS</legend>
+                    <div class="field">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Type de Munition</th>
+                                    <th>Bonus / Effet</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- A MODIFIER EN JAVASCRIPT -->
+                            </tbody>
+                        </table>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>BUTIN/QU&Ecirc;TE</legend>
+                    <div class="field">
+                        <!-- A MODIFIER EN JAVASCRIPT -->
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>NOURRITURE</legend>
+                    <div class="field">
+                        <!-- A MODIFIER EN JAVASCRIPT -->
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>GEMMES</legend>
+                    <div class="field">
+                        <!-- A MODIFIER EN JAVASCRIPT -->
+                    </div>
+                </fieldset>    
+                <h1>APTITUDES PARFOIS &Eacute;TRANGES</h1>
+                <fieldset>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Descriptions et conditions</th>
+                                <th>Bonus</th>
+                                <th>Occurences</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- A MODIFIER EN JAVASCRIPT -->
+                        </tbody>
+                    </table>
+                </fieldset> 
+                <h1>RENFORCEMENT, TALENTS, ET AUTRES AJOUTS</h1> 
+                <fieldset>
+                    <legend>Renforcement (niveau 5) et sp&eacute:cialisation (niveau 10)</legend>
+                    <div class="field">
+                        <!-- A MODIFIER EN JAVASCRIPT -->
+                    </div>
+                    <div class="field">
+                        <!-- A MODIFIER EN JAVASCRIPT -->
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Talents et Ma&icirc;trises</legend>
+                    <!-- A MODIFIER EN JAVASCRIPT -->
+                </fieldset>  
+                <fieldset>
+                    <legend>Coups sp&eacute:ciaux : liste et notes</legend>
+                    <div class="field">
+                        <!-- A MODIFIER EN JAVASCRIPT -->
+                    </div>
+                </fieldset>  
+                <fieldset>
+                    <legend>NOTES</legend>
+                    <textarea></textarea>
+                </fieldset>                
             </form>
         </main>
         <footer>
             <script src="script.js"></script>
+            <script src="calcul.js"></script>
         </footer>
     </body>
 </html>

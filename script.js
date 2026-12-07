@@ -5,9 +5,8 @@ const statINTBase = document.getElementById('stat-int-base');
 
 statADBase.addEventListener('input', function (event){
         
-        temp = (+event.target.value+ +statINTBase.value)/2;
-        console.log(temp);
-        magiePhys.value = temp;
+        magiePhys.value = Math.ceil((+event.target.value+ +statINTBase.value)/2);
+
 });
 
 
